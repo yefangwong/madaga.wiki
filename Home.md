@@ -1,3 +1,3 @@
 Welcome to the madaga wiki!<br>
-## TODO LIST
+## TODO List
 1. Lung Tumor Detection. 
