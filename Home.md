@@ -10,7 +10,7 @@ Originally envisioned in **June 2012** as the **Cornelius Service Platform (CSP)
 
 ![Cornelius Architecture (June 2012)](https://user-images.githubusercontent.com/9351189/187391339-75a2c098-6ca7-4c43-ae61-bd5c4cd1fa5c.png)
 
-> *Platform roadmap originally designed in June 2012 by Mark Wong (yefangwong), later extended with the 2023 Text-to-SQL Synthesizer research (Tamkang University Master's Thesis, DOI: `10.6846/tku202300657`) and the 2026 Zero-ERD + Default Zero-AI Compute architecture.*
+> *Platform roadmap originally designed in June 2012 by Mark Wong (yefangwong), later extended with the 2023 Text-to-SQL Synthesizer research (Tamkang University Master's Thesis, DOI: `10.6846/tku202300657`) and the 2026 Zero-ERD + Determinism-First Utility AI Compute architecture.*
 
 ---
 
@@ -22,8 +22,9 @@ Originally envisioned in **June 2012** as the **Cornelius Service Platform (CSP)
    - Standard open-source domain primitives: `DataPipeline`, `UnitOfWork`, `TxSubmitter`, `ISqlExecutor`, `AppError` / `AppErrors`.
    - Millisecond-level pure **JUnit 5** unit tests (no `@SpringBootTest` in BL tests) and Alibaba P3C static quality gating.
 
-2. **Default Zero-AI / Opt-in Compute Mode (`ARCH-004`)**
-   - Designed to run 100% deterministically on developer laptops (e.g., MacBook Pro) with **zero local model loading and zero external LLM API calls by default** (`AI Master Switch = OFF`, primary route = `NONE`).
+2. **Determinism & Security First · Utility-Grade AI Compute (`ARCH-004`)**
+   - AI compute is treated like tap water — natural, metered, guarded, and ready on demand — while **determinism and security always come first**.
+   - Runs 100% deterministically on developer laptops (e.g., MacBook Pro) with **standby-by-default compute** (`AI Master Switch = OFF`, primary route = `NONE`) — zero idle local model loading and zero unintended external LLM API calls.
    - Built on **eTOM RM&O** principles under **System Management ➔ Compute Management** (`/manage/compute/*`):
      - **Resource Inventory** (`inventory`) — Multi-node catalog (On-Prem Ollama / Cloud OpenAI-Compatible / Edge vLLM) with encrypted API keys and on-demand health probes.
      - **QoS Monitor** (`qos`) — 24h TTFT, Tokens/s, SLA success rate, and per-module latency breakdown.
@@ -69,7 +70,7 @@ Originally envisioned in **June 2012** as the **Cornelius Service Platform (CSP)
 - [x] Cornelius Clean-Room `BaseBL` + `UnitOfWork` / `TxSubmitter` / `DataPipeline` foundation
 - [x] Secure Dev-only Admin OpenAPI 3 / Swagger & Persistent Remember-Me authentication
 - [x] HR@IS Deterministic Report Management & Settings (Schema Definitions + Ontology Dictionary)
-- [x] AI Compute Resource Management Portal (Community MVP + Default Zero-AI / Opt-in Mode)
+- [x] AI Compute Resource Management Portal (Community MVP + Determinism-First Utility Compute)
 - [ ] RBAC Management backend RESTful CRUD (`/api/v1/users`, `/api/v1/roles`, `/api/v1/permissions`)
 - [ ] Multi-datasource JDBC metadata discovery & AST-level `LLM-SQL-Guard`
 - [ ] Streaming Excel (`SXSSFWorkbook`) & RPA Webhook dispatch
