@@ -4,6 +4,16 @@
 
 ---
 
+## Architecture Evolution & Historical Roadmap (Since June 2012)
+
+Originally envisioned in **June 2012** as the **Cornelius Service Platform (CSP)** architecture roadmap, Madaga has evolved across more than a decade into a modern Clean-Room Java + AI-Native enterprise platform:
+
+![Cornelius Architecture (June 2012)](https://user-images.githubusercontent.com/9351189/187391339-75a2c098-6ca7-4c43-ae61-bd5c4cd1fa5c.png)
+
+> *Platform roadmap originally designed in June 2012 by Mark Wong (yefangwong), later extended with the 2023 Text-to-SQL Synthesizer research (Tamkang University Master's Thesis, DOI: `10.6846/tku202300657`) and the 2026 Zero-ERD + Default Zero-AI Compute architecture.*
+
+---
+
 ## Core Architecture Pillars
 
 1. **Cornelius Clean-Room Business Layer (Zero-Spring Pollution)**
